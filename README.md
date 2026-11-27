@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Alejandro%20Gómez%20Izquierdo&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20de%20Full%20Stack&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Alejandro%20Gómez%20Izquierdo&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Full%20Stack&descAlignY=58&descSize=18" width="100%"/>
 
 ### 👋 ¡Hola! Soy Alejandro, estudiante de DAM y desarrollador full stack en formación
 
