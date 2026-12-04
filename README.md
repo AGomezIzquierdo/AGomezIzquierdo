@@ -5,8 +5,9 @@
 ### 👋 ¡Hola! Soy Alejandro, desarrollador full stack
 
 <img src="https://img.shields.io/badge/Montequinto,%20Sevilla-1e293b?style=for-the-badge&logo=googlemaps&logoColor=38bdf8" />
-<img src="https://img.shields.io/badge/DAM%20·%20IES%20Hermanos%20Machado-1e293b?style=for-the-badge&logo=bookstack&logoColor=38bdf8" />
+<img src="https://img.shields.io/badge/Técnico%20Superior%20en%20DAM-1e293b?style=for-the-badge&logo=bookstack&logoColor=38bdf8" />
 <img src="https://img.shields.io/badge/English%20B2%20Cambridge-1e293b?style=for-the-badge&logo=googletranslate&logoColor=38bdf8" />
+<img src="https://img.shields.io/badge/Disponible%20para%20trabajar-1e293b?style=for-the-badge&logo=handshake&logoColor=22c55e" />
 
 </div>
 
@@ -17,7 +18,7 @@
 ```java
 public class AlejandroGomez {
     String ubicacion   = "Montequinto, Sevilla";
-    String formacion   = "Desarrollo de Aplicaciones Multiplataforma (DAM)";
+    String titulo      = "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)";
     String centro      = "I.E.S. Hermanos Machado";
     String practicas   = "Universidad de Sevilla — Bases de datos y Desarrollo web (2026)";
     String idiomas[]   = {"Español (nativo)", "Inglés (B2 Cambridge)"};
@@ -25,11 +26,12 @@ public class AlejandroGomez {
 }
 ```
 
-- 🔭 Ahora mismo estoy formándome en **desarrollo full stack**, **bases de datos** y **desarrollo Android**
-- 🌱 Aprendiendo cada día más sobre **React**, **Angular** y **Docker**
-- 🏛️ En 2026 hice mis prácticas en la **Universidad de Sevilla**
+- 🎓 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**
+- 🔭 Centrado en **desarrollo full stack**, **bases de datos** y **desarrollo Android**
+- 🌱 Ahora profundizando en **React**, **Angular** y **Docker**
+- 🏛️ Prácticas en la **Universidad de Sevilla** (2026): bases de datos y desarrollo web
 - 🛍️ Lancé mi propia marca de ropa con **Shopify**: tienda, catálogo, diseño y marketing
-- ⚡ Me encanta convertir ideas en aplicaciones que funcionan
+- 💼 **Abierto a oportunidades laborales**: ¡hablemos!
 
 ---
 
