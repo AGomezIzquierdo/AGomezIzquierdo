@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Alejandro%20Gómez%20Izquierdo&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Full%20Stack&descAlignY=58&descSize=18" width="100%"/>
 
-### 👋 ¡Hola! Soy Alejandro, estudiante de DAM y desarrollador full stack en formación
+### 👋 ¡Hola! Soy Alejandro, desarrollador full stack
 
 <img src="https://img.shields.io/badge/Montequinto,%20Sevilla-1e293b?style=for-the-badge&logo=googlemaps&logoColor=38bdf8" />
 <img src="https://img.shields.io/badge/DAM%20·%20IES%20Hermanos%20Machado-1e293b?style=for-the-badge&logo=bookstack&logoColor=38bdf8" />
